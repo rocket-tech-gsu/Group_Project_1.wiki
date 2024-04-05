@@ -5,3 +5,9 @@
 
 Additional Sensors to Consider
 * **Pressure Sensor (Find Name)** - Measures the pressure of the rocket to check if internal and external pressure is optimal
+
+
+
+Links:
+[SD Card Example](https://docs.arduino.cc/learn/programming/sd-guide/)
+[Accelerometer and Gyroscope Example](https://randomnerdtutorials.com/arduino-mpu-6050-accelerometer-gyroscope/)
